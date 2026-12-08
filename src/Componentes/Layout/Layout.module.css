@@ -1,0 +1,2 @@
+.layoutContenedor { min-height:100vh; display:flex; flex-direction:column; overflow-x:clip; }
+.contenidoPrincipal { flex:1; width:100%; margin:0 auto; }

@@ -1,0 +1,6 @@
+/* Flexbox con wrap: las tarjetas pasan a la línea siguiente cuando no entran */
+.grilla { display:flex; flex-wrap:wrap; gap:1.25rem; margin-top:1.75rem; }
+.celda { flex:1 1 235px; max-width:100%; display:flex; }
+.celda > * { flex:1; }
+@media(min-width:900px) { .celda { max-width:calc(33.333% - .85rem); } }
+@media(min-width:1150px) { .celda { max-width:calc(25% - .95rem); } }

@@ -1,0 +1,5 @@
+.contenedor { width:100%; max-width:1180px; margin:0 auto; padding:3rem 1.25rem 2rem; }
+.encabezado { text-align:center; max-width:720px; margin:0 auto 1rem; }
+.titulo { color:#f8fafc; font-size:clamp(1.8rem,4vw,2.5rem); line-height:1.15; font-weight:800; letter-spacing:-.04em; margin:0 0 .85rem; }
+.estado,.error { text-align:center; padding:2rem; color:#cbd5e1; }
+.error { color:#fca5a5; }

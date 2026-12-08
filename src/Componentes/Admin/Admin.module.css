@@ -1,0 +1,6 @@
+.dosColumnas { display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; }
+.columna { flex:1 1 360px; min-width:0; }
+.subtitulo { color:#f8fafc; font-size:1.15rem; font-weight:800; margin:0 0 1rem; overflow-wrap:anywhere; }
+.vacio { text-align:center; color:#9ba6bb; padding:1.5rem; }
+.listaSimple { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:.75rem; }
+.filaSimple { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem; background:#171d2b; border:1px solid #293247; border-radius:12px; padding:.8rem 1rem; color:#e2e8f0; }

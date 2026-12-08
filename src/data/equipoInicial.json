@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Martin Martinez",
+    "email": "martin@tiendareact.com",
+    "puesto": "Desarrollo web",
+    "foto": "https://i.pravatar.cc/240?img=12"
+  },
+  {
+    "nombre": "Fernanda Fernandez",
+    "email": "fernanda@tiendareact.com",
+    "puesto": "Diseño UX/UI",
+    "foto": "https://i.pravatar.cc/240?img=47"
+  },
+  {
+    "nombre": "Gonzalo Gonzalez",
+    "email": "gonzalo@tiendareact.com",
+    "puesto": "Desarrollo web",
+    "foto": "https://i.pravatar.cc/240?img=33"
+  }
+]
